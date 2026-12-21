@@ -6,5 +6,5 @@ window.SPLITDATA_CONFIG = {
   endpoint: "https://script.google.com/macros/s/AKfycbzjx9tXop-4FMulI-3YrrnXmNbuBb7bPJsQS_vvbxHmwhgMXJzqzeYIDUcHBxjlL2avAA/exec",
   // ゲームデータのアップロード(upload.html)の「GitHubでログイン」。GitHub App の Client ID と、gas/Login.gs を公開したURL。
   githubClientId: "Iv23liNkQ0xAhkmZxkmP",
-  loginEndpoint: "https://script.google.com/macros/s/AKfycbzUdkRnsADgn5DwhoGVXvicUOIdLNm_9IFO52INDmp1N8ZowpJYDDHMFHUZLBLHDpaB/exec",
+  loginEndpoint: "https://script.google.com/macros/s/AKfycbyay9cfm2PfN5GTJBC7bz11klTVq_T9eFIK1M2hRVWBzvFHqg87upWaHDm4jw94w1y-3A/exec",
 };
